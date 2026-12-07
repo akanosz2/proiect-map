@@ -3,10 +3,9 @@ node_modules/
 dist/
 coverage/
 *.log
+.idea/
 
 # Secrete. Nu comiteti niciodata credentiale.
 .env
 *.pem
 *.key
-
-./idea
